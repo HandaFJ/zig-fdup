@@ -1,0 +1,12 @@
+# Zig build artifacts and cache
+.zig-cache/
+zig-out/
+
+# Legacy Zig cache directory (older versions)
+zig-cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

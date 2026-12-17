@@ -1,0 +1,11 @@
+.{
+    .name = .fdup,
+    .version = "0.1.0",
+    .fingerprint = 0x729ae8b085ebe41e, // `zig build` 時に自動生成・更新される値
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
